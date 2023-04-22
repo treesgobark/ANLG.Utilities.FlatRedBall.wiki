@@ -39,4 +39,4 @@ Don't worry about the error, we'll fix it in a bit.
 
 ![image](https://user-images.githubusercontent.com/6179393/233763827-0e165a95-8ee5-4dd8-9470-d5b72c4bfd43.png)
 
-- If everything went right, you should be able to start your game and see your states changing in the `Debug` console if you made your states write to it.
+- If everything went right, you should be able to start your game, move your character, and see your states changing in the `Debug` console if you made your states write to it.
