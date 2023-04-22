@@ -5,3 +5,4 @@ How to install this library:
 
 Tutorials:
 - [[Controllers|controller-tutorial]]
+- [[Animation Controllers|animation-controller-tutorial]]
